@@ -18,7 +18,7 @@
 - Acariciar, hacer cosquillas; tocar la cola o insistir lo enfada.
 - Monedas, experiencia y niveles. Guardado en el dispositivo.
 - Voz (botón 🎤): escucha y repite en tono agudo. El audio no se guarda ni se envía. Necesita HTTPS y permiso de micrófono.
-- Tienda (botón 🛍️): solo fondos (Cuarto de niño, Pascua, Halloween, Navidad, Futurista); se ven en todas las estancias y algunos se desbloquean por nivel.
+- Tienda: fondos (Cuarto de niño, Pascua, Halloween, Navidad, Futurista); se ven en todas las estancias y algunos se desbloquean por nivel.
 - Premio al subir de nivel: 20 + 5×nivel monedas, y 100 extra cada 5 niveles.
 
 ## Diseño
@@ -26,6 +26,8 @@ Plano con degradados y sombras. Koco: turquesa, ojos ámbar, placas naranjas, co
 Expresiones: normal, feliz, riendo, sorprendido, enfadado, triste, dormido, comiendo. Sonidos sintetizados.
 
 ## Cambios
+- v10: etapas por nivel (niño 1-4, adolescente 5-9, adulto 10+), chico/chica en Ajustes, ropa en la tienda y canción del piano al azar. Caché `koco-v10`.
+- v9: minijuego Piano (3 canciones de dominio público, fichas largas, 3 estrellas) y fondos más caros. Caché `koco-v9`.
 - v8: 4 estados de necesidad (hambriento, sucio, soñoliento, aburrido; aparecen por debajo del 40 %) e iconos SVG propios en lugar de emojis. Caché `koco-v8`.
 - v7: nuevo personaje Koco chibi (código de Victor), reacciones a caricias, golpes y cola, animaciones al dormir y comer, pelota de fútbol. Caché `koco-v7`.
 - v6: Koco más pequeño en Atrapar; la pelota se activa con botón; tienda solo con fondos (ropa y adornos retirados). Caché `koco-v6`.

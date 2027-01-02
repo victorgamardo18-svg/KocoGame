@@ -26,7 +26,7 @@ Plano con degradados y sombras. Koco: turquesa, ojos ámbar, placas naranjas, co
 Expresiones: normal, feliz, riendo, sorprendido, enfadado, triste, dormido, comiendo. Sonidos sintetizados.
 
 ## Cambios
-- v10: etapas por nivel (niño 1-4, adolescente 5-9, adulto 10+), chico/chica en Ajustes, ropa en la tienda y canción del piano al azar. Caché `koco-v10`.
+- v10: etapas por nivel (niño 1-4, adolescente 5-9, adulto 10+), chico/chica en Ajustes, ropa en la tienda y canción del piano al azar. Caché `koco-v11`.
 - v9: minijuego Piano (3 canciones de dominio público, fichas largas, 3 estrellas) y fondos más caros. Caché `koco-v9`.
 - v8: 4 estados de necesidad (hambriento, sucio, soñoliento, aburrido; aparecen por debajo del 40 %) e iconos SVG propios en lugar de emojis. Caché `koco-v8`.
 - v7: nuevo personaje Koco chibi (código de Victor), reacciones a caricias, golpes y cola, animaciones al dormir y comer, pelota de fútbol. Caché `koco-v7`.

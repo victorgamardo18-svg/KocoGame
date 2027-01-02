@@ -1,7 +1,7 @@
 # Koco — PROJECT_CONTEXT
 ## Archivos
 - index.html: juego completo (SVG, lógica, sonidos)
-- sw.js (caché `koco-v10`; subir versión al cambiar archivos), manifest.webmanifest, icon.png
+- sw.js (caché `koco-v11`; subir versión al cambiar archivos), manifest.webmanifest, icon.png
 - RESUMEN.md
 ## Implementado
 Necesidades, 4 estancias, expresiones, animaciones, sonidos, monedas/niveles, voz, tienda de fondos y ropa, etapas de crecimiento, ajuste chico/chica, premios por nivel, pelota en la pantalla principal, 3 minijuegos (memoria, atrapar, piano), guardado local (`koco.v1`). Sin Supabase.

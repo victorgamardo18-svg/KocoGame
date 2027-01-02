@@ -996,7 +996,7 @@ setInterval(()=>{if(S.sleeping)SFX.snore(),fx(ico('zzz'))},3500);
 setInterval(()=>{ if(S.sleeping||faceUntil)return; const k=Object.keys(NEEDS).find(k=>S[k]<25);
   if(k){say({food:'Tengo hambre…',bath:'Necesito un baño',energy:'Tengo sueño…',fun:'¿Jugamos?'}[k]);SFX.sad()} },12000);
 document.addEventListener('visibilitychange',()=>{tick();save()});
-if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
+if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost'))navigator.serviceWorker.register('sw.js').catch(()=>{});
 </script>
 </body>
 </html>
